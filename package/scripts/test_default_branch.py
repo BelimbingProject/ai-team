@@ -234,7 +234,7 @@ class NestedRepositoryLanePlacementTest(unittest.TestCase):
         self.bare = self.base / "ext.git"
         self._run(["git", "init", "-q", "--bare", str(self.bare)])
         self._run(["git", "--git-dir", str(self.bare), "symbolic-ref", "HEAD", "refs/heads/main"])
-        self.ext = self.host / "app" / "Extensions" / "SbGroup"
+        self.ext = self.host / "app" / "Extensions" / "AcmeGroup"
         self._run(["git", "init", "-q", "-b", "main", str(self.ext)])
         (self.ext / "e.txt").write_text("e\n", encoding="utf-8")
         self._run(["git", "add", "-A"], cwd=self.ext)
