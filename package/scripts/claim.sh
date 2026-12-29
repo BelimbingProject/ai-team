@@ -319,7 +319,7 @@ fi
 title="${CLAIM_TITLE:-$(jq -r .title <<<"$issue_json") (#${issue})}"
 # Placing the lane worktree beside $root is only safe when $root's parent is
 # inert. It is not when this repository is a nested checkout: for
-# app/Extensions/SbGroup that resolves inside app/Extensions/, which the host
+# app/Extensions/AcmeGroup that resolves inside app/Extensions/, which the host
 # application scans for modules, so a lane worktree can register phantom
 # modules in the composed app (#445). Default outside the outermost work tree
 # instead, and keep lanes together rather than scattering siblings.
